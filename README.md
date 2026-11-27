@@ -13,7 +13,7 @@
   <a href="mailto:nishthapnt@gmail.com"><img src="https://img.shields.io/badge/Email-1b1729?style=for-the-badge&logo=gmail&logoColor=f0553f" alt="Email" /></a>
   <a href="https://drive.google.com/file/d/1HeJUAvJeSAGdExvFAa2N0fIcM_fFCVVJ/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-1b1729?style=for-the-badge&logo=googledocs&logoColor=e8669b" alt="Resume" /></a>
   <!-- TODO: swap this link for the live portfolio URL once it's deployed -->
-  <a href="https://github.com/nishthapnt/nishthapnt-portfolio"><img src="https://img.shields.io/badge/Portfolio-1b1729?style=for-the-badge&logo=vercel&logoColor=9d97ea" alt="Portfolio" /></a>
+  <a href="https://nishthapnt-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1b1729?style=for-the-badge&logo=vercel&logoColor=9d97ea" alt="Portfolio" /></a>
 </p>
 
 <h3 align="center">Projects</h3>
