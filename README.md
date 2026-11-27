@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/nishthapnt">
-    <img src="https://readme-typing-svg.demolab.com?font=Bricolage+Grotesque&weight=800&size=30&duration=2800&pause=900&color=F6C344&center=true&vCenter=true&width=520&height=50&lines=hi%2C+I'm+Nishtha+%E2%9C%A6;full-stack+engineer;APIs+%E2%80%A2+automation+%E2%80%A2+LLMs" alt="hi, I'm Nishtha. full-stack engineer. APIs, automation, LLMs." />
+    <img src="https://readme-typing-svg.demolab.com?font=Bricolage+Grotesque&weight=800&size=30&duration=2800&pause=900&color=F6C344&center=true&vCenter=true&width=520&height=50&lines=hi%2C+I'm+Nishtha+%E2%9C%A6;full-stack+engineer;APIs+%E2%80%A2+automation+%E2%80%A2+LLMs;NASA+Space+Apps+2nd+place+%F0%9F%8F%86" alt="hi, I'm Nishtha. full-stack engineer. APIs, automation, LLMs. NASA Space Apps 2nd place." />
   </a>
 </p>
 
@@ -48,10 +48,6 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nishthapnt/nishthapnt/output/github-snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/nishthapnt/nishthapnt/output/github-snake.svg" alt="Snake eating my contribution graph" />
   </picture>
-</p>
-
-<p align="center">
-  <img src="avatar.png" alt="Illustration of Nishtha coding at her desk under a lamp" width="600" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:f6c344,50:e8669b,100:f0553f" width="100%" alt="" />
